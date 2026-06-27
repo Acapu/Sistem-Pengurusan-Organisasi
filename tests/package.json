@@ -1,0 +1,15 @@
+{
+  "name": "spoku-tests",
+  "version": "1.0.0",
+  "description": "SPOKU System Testing Suite",
+  "scripts": {
+    "test:api": "playwright test api/ --reporter=html",
+    "test:e2e": "playwright test e2e/ --reporter=html",
+    "test:all": "playwright test --reporter=html"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
