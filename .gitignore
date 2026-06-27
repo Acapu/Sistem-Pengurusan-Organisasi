@@ -1,0 +1,9 @@
+frontend/node_modules
+frontend/package-lock.json
+backend/node_modules
+backend/package-lock.json
+.claude/settings.local.json
+backend/.env
+frontend/.env
+.env
+backend/uploads
